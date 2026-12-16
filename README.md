@@ -1,6 +1,6 @@
 # 👋 Welcome to Vishadeep Tech
 
-Building practical local service websites, interactive English-Hindi learning games, and everyday digital tools from **Patna, Bihar (India)**.
+Building practical local service websites, interactive English-Hindi learning apps, and everyday digital tools from **Patna, Bihar (India)**.
 
 📞 **Call / WhatsApp:** [+91 85799 20667](https://wa.me/918579920667)  
 📧 **Email:** vishadeeptech@gmail.com
@@ -15,16 +15,17 @@ Building practical local service websites, interactive English-Hindi learning ga
 
 ---
 
-## 🎮 Project 2: Spell It Right Pro (English-Hindi Game & Coach)
-Free English-Hindi learning game for Mobile and PC — A–Z words with Hindi meanings, Smart Dictionary, Writing Studio, Fluency Tongue Twisters, Word Rain arcade game, AI Coach, and shareable WhatsApp achievement cards.
+## 🎮 Project 2: DKM English (English-Hindi Learning App & Game)
+Interactive English-Hindi vocabulary and practice app for Mobile and PC — A–Z words with Hindi meanings, Smart Dictionary, Writing Studio, Fluency Tongue Twisters, Word Rain arcade game, AI Coach, and shareable WhatsApp achievement cards.
 
-- 🔗 **Play Free Online:** *(Live hone ke baad Cloudflare link yahan paste karna hai)*
+- 🔗 **Open & Install Free:** *(Live hone ke baad Cloudflare link yahan paste karna hai)*
 
 ---
 
 ## 🚀 Upcoming Projects
-New web apps and local utility tools are currently in development under **Vishadeep Tech**.
+Expanding **DKM English** into a dedicated website and building more useful local web tools under **Vishadeep Tech**.
 
 ---
 
 **Founder:** Deepak Kumar — Vishadeep Tech & SevaDeep Services
+****
